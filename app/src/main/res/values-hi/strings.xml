@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Aplicación de Puntuación</string>
+    <string name="game_title">Juego de Puntuación</string>
+    <string name="add_one">Agregar 1</string>
+    <string name="add_two">Agregar 2</string>
+    <string name="reset_score">Reiniciar</string>
+    <string name="default_score">Puntuación: 0</string>
+    <string name="score_value">Puntuación: %1$d</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#3F51B5</color>
+    <color name="purple_700">#303F9F</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_one">Add 1</string>
+    <string name="add_two">Add 2</string>
+    <string name="app_name">Score App</string>
+    <string name="default_score">Score: 0</string>
+    <string name="game_title">Score Game</string>
+    <string name="reset_score">Reset</string>
+    <string name="score_value">Score: %1$d</string>
+    <style name="Theme.Core1Game" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/white</item>
+    </style>
+</resources>
