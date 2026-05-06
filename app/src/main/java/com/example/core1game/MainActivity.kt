@@ -68,4 +68,56 @@ class MainActivity : AppCompatActivity() {
     private fun updateScoreDisplay() {
         scoreText.text = getString(R.string.score_value, score)
     }
-~
+
+    private fun playClickSound() {
+        clickSound?.let {
+            if (it.isPlaying) {
+                it.seekTo(0)
+            }
+            it.start()
+        }
+    }
+
+    private fun checkWin() {
+        if (score >= WIN_SCORE) {
+            Log.d(TAG, "Win condition reached at score $score")
+            winSound?.start()
+        }
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        outState.putInt(SCORE_KEY, score)
+        Log.d(TAG, "onSaveInstanceState called. Saved score = $score")
+        super.onSaveInstanceState(outState)
+    }
+
+    override fun onStart() {
+        super.onStart()
+        Log.d(TAG, "onStart called")
+    }
+
+    override fun onResume() {
+        super.onResume()
+        Log.d(TAG, "onResume called")
+    }
+
+    override fun onPause() {
+        super.onPause()
+        Log.d(TAG, "onPause called")
+    }
+
+    override fun onStop() {
+        super.onStop()
+        Log.d(TAG, "onStop called")
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        Log.d(TAG, "onDestroy called")
+
+        clickSound?.release()
+        winSound?.release()
+        clickSound = null
+        winSound = null
+    }
+}
